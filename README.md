@@ -4,6 +4,10 @@
 
 **Walk the site, save one capture per place, and see where your networks reach: the car park where an attacker can sit, the rooms where clients will roam to a stronger impostor.**
 
+![WiFiMap — a real run](docs/demo.svg)
+
+<sub>A real run, recorded for this README — where it ran is in the window title and under [Tested against](#tested-against).</sub>
+
 Save one capture per location (WiFiSurvey `--write`, airodump-ng, Kismet, Wireshark — any monitor-mode pcap) and give
 them to WiFiMap with a label: `--survey "Floor 1=f1.pcap" --survey "Car park=park.pcap"`. Mark the places outside the
 premises with `--outside` and name your networks with `--ssid`. WiFiMap puts every access point's strongest signal

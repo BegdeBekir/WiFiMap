@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="893" height="708" viewBox="0 0 893 708" role="img" aria-label="wifimap — virtual radio lab capture (mac80211_hwsim)">
+<rect width="893" height="708" rx="10" fill="#0d1117"/>
+<rect width="893" height="30" rx="10" fill="#161b22"/><rect y="20" width="893" height="10" fill="#161b22"/>
+<circle cx="18" cy="15" r="6" fill="#ff5f57"/><circle cx="38" cy="15" r="6" fill="#febc2e"/><circle cx="58" cy="15" r="6" fill="#28c840"/>
+<text x="446" y="19" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12">wifimap — virtual radio lab capture (mac80211_hwsim)</text>
+<g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" xml:space="preserve" style="white-space:pre">
+<text x="20" y="62"><tspan fill="#3fb950" font-weight="bold">$ </tspan><tspan fill="#e6edf3">wifimap --survey 'Floor 1=wifi_lab.pcap' --survey 'Street=attacks.pcap' --outside Street --ssid CORP-WIFI</tspan></text>
+<text x="20" y="89"><tspan fill="#79c0ff" font-weight="bold">SSID              BSSID              CH  SECURITY              STRONGEST AT  dBm  HEARD AT</tspan></text>
+<text x="20" y="107"><tspan fill="#484f58">----------------  -----------------  --  --------------------  ------------  ---  -----------</tspan></text>
+<text x="20" y="125"><tspan fill="#c9d1d9">CORP-5G           00:11:22:33:44:03  36  WEP                   Street        -40  Street -40</tspan></text>
+<text x="20" y="143"><tspan fill="#c9d1d9">CORP-5G           02:00:00:00:94:00  36  WPA3-SAE              Floor 1       -20  Floor 1 -20</tspan></text>
+<text x="20" y="161"><tspan fill="#c9d1d9">CORP-EAP          02:00:00:00:91:00  6   WPA2-Enterprise       Floor 1       -30  Floor 1 -30</tspan></text>
+<text x="20" y="179"><tspan fill="#c9d1d9">CORP-TRANS        02:00:00:00:8b:00  6   WPA2/WPA3-transition  Floor 1       -30  Floor 1 -30</tspan></text>
+<text x="20" y="197"><tspan fill="#c9d1d9">CORP-WIFI         00:11:22:33:44:01  6   WPA2-PSK              Street        -40  Street -40</tspan></text>
+<text x="20" y="215"><tspan fill="#c9d1d9">CORP-WIFI         02:00:00:00:8a:00  6   WPA2-PSK              Floor 1       -30  Floor 1 -30</tspan></text>
+<text x="20" y="233"><tspan fill="#c9d1d9">CORP-WIFI         02:00:00:00:8f:00  6   Open                  Floor 1       -30  Floor 1 -30</tspan></text>
+<text x="20" y="251"><tspan fill="#c9d1d9">CORP-WPA3         00:11:22:33:44:02  6   WPA3-SAE              Street        -40  Street -40</tspan></text>
+<text x="20" y="269"><tspan fill="#c9d1d9">FREE-0000         02:00:5a:00:00:00  1   Open                  Street        -40  Street -40</tspan></text>
+<text x="20" y="287"><tspan fill="#c9d1d9">FREE-0037         12:01:5a:07:0d:01  1   Open                  Street        -40  Street -40</tspan></text>
+<text x="20" y="305"><tspan fill="#c9d1d9">FREE-0074         22:02:5a:0e:1a:02  1   Open                  Street        -40  Street -40</tspan></text>
+<text x="20" y="323"><tspan fill="#c9d1d9">FREE-0111         32:03:5a:15:27:03  1   Open                  Street        -40  Street -40</tspan></text>
+<text x="20" y="341"><tspan fill="#c9d1d9">FREE-0148         02:04:5a:1c:34:04  1   Open                  Street        -40  Street -40</tspan></text>
+<text x="20" y="359"><tspan fill="#c9d1d9">FREE-0185         12:05:5a:23:41:05  1   Open                  Street        -40  Street -40</tspan></text>
+<text x="20" y="377"><tspan fill="#c9d1d9">FREE-0222         22:06:5a:2a:4e:06  1   Open                  Street        -40  Street -40</tspan></text>
+<text x="20" y="395"><tspan fill="#c9d1d9">FREE-0259         32:07:5a:31:5b:07  1   Open                  Street        -40  Street -40</tspan></text>
+<text x="20" y="413"><tspan fill="#c9d1d9">FREE-0296         02:08:5a:38:68:08  1   Open                  Street        -40  Street -40</tspan></text>
+<text x="20" y="431"><tspan fill="#c9d1d9">FREE-0333         12:09:5a:3f:75:09  1   Open                  Street        -40  Street -40</tspan></text>
+<text x="20" y="449"><tspan fill="#c9d1d9">FREE-0370         22:0a:5a:46:82:0a  1   Open                  Street        -40  Street -40</tspan></text>
+<text x="20" y="467"><tspan fill="#c9d1d9">FREE-0407         32:0b:5a:4d:8f:0b  1   Open                  Street        -40  Street -40</tspan></text>
+<text x="20" y="485"><tspan fill="#c9d1d9">FREE-0444         02:0c:5a:54:9c:0c  1   Open                  Street        -40  Street -40</tspan></text>
+<text x="20" y="503"><tspan fill="#c9d1d9">FREE-0481         12:0d:5a:5b:a9:0d  1   Open                  Street        -40  Street -40</tspan></text>
+<text x="20" y="521"><tspan fill="#c9d1d9">FREE-0518         22:0e:5a:62:b6:0e  1   Open                  Street        -40  Street -40</tspan></text>
+<text x="20" y="539"><tspan fill="#c9d1d9">FREE-0555         32:0f:5a:69:c3:0f  1   Open                  Street        -40  Street -40</tspan></text>
+<text x="20" y="557"><tspan fill="#c9d1d9">FREE-0592         02:10:5a:70:d0:10  1   Open                  Street        -40  Street -40</tspan></text>
+<text x="20" y="575"><tspan fill="#c9d1d9">FREE-0629         12:11:5a:77:dd:11  1   Open                  Street        -40  Street -40</tspan></text>
+<text x="20" y="593"><tspan fill="#484f58" font-style="italic">… 30 more row(s)</tspan></text>
+<text x="20" y="629"><tspan fill="#79c0ff" font-weight="bold">SEVERITY  TARGET                         FINDING</tspan></text>
+<text x="20" y="647"><tspan fill="#484f58">--------  -----------------------------  -------------------------------------------------------------------</tspan></text>
+<text x="20" y="665"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    CORP-WIFI                      'CORP-WIFI' is usable at 'Street' (-40 dBm)</tspan></text>
+<text x="20" y="683"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    CORP-WIFI (00:11:22:33:44:01)  Access point 00:11:22:33:44:01 of 'CORP-WIFI' is heard only outside</tspan></text>
+</g>
+</svg>
